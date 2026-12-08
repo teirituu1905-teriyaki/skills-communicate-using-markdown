@@ -2,9 +2,7 @@
 # Daily Learning 
 ## Morning Planning 
  
-用 HTML 的
-<img> ，带 
-src
+
 <img alt="Cloudy morning"
 src="https://octodex.github.com/images/cloud.jpg" width="100"
 align="right">
